@@ -1,0 +1,7 @@
+Qingdao HongKing All-Win Technology Co., Ltd. in your best one-stop solution of eyelashes. We have more than 200 workers who can produce more than 50000 pairs false eyelashes every month. Our main products are mink lashes, faux mink lashes, [magnetic lashes](https://www.lamylash.com/wholesale-lashes-en/wholesale-magnetic-lashes-en.html), cluster lashes, eyelash extensions, and lash tools. 
+## How to order false eyelashes?
+* Firstly, you need to choose lash styles. We have more than 1000 styles lashes for you to choose from. Welcome to contact us to get catalog.
+* Secondly, you need to custom lash boxes. We have more than 200 styles lash boxes. We can print your logo on the lash boxes. And, if you don't have a logo. We can design a logo for you freely. If we don't have the lash boxes you need, we can custom the lash boxes according to your design. Even you just have a picture, we can design the lash boxes.
+* Thirdly, we can package the goods and delivery to you as soon as possible. We have cooperation with DHL, FedEx, and many shipping agents. We can give you the affordable shipping method with fast delivery. The delivery time of DHL and FedEx is about 2 to 5 days. And, the delivery time of shipping agents is about 7 days, 14 days, or 30 days.
+By the way, if you are an Amazon seller, we can send products to your FBA warehouse directly. We can print and stick product label and carton label.
+We will be your best One-Stop solution of lashes.
